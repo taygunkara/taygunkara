@@ -1,20 +1,30 @@
 <h1 align="center">Taygun Kara</h1>
 <h3 align="center">Software Test Engineer | ISTQB Certified Tester</h3>
 
-## About Me
+QA Engineer with a Java test-automation focus. I build UI and API automation and test the business rules where defects cost real money: payments, tiered B2B pricing, VAT bands, account reconciliation.
 
-I’m a dedicated Software Test Engineer with a background in Mechatronics Engineering and hands-on experience in both manual and automated testing. My focus is on building scalable, maintainable, and efficient test systems.
+Technical Reviewer for the ISTQB® CT-GenAI syllabus. Reviewed the Turkish translations of CT-AI v2.0 and CTAL Test Analyst with the Turkish Testing Board.
 
-I began my QA journey as the co-founder of a B2C marketplace startup, where I took full responsibility for software quality. I started with manual test design and defect tracking, then moved on to building UI test automation frameworks using Java and Selenium to verify payment flows, cross-browser behavior, and business-critical features.
+## Client work (2024–present, project-based)
 
-In my next role at a B2B/B2C e-commerce company, I led test processes from planning to execution. I designed smoke, regression, functional, and responsive UI tests, and built a hybrid automation framework using Selenium and Rest Assured. I structured modular scripts with the Page Object Model and integrated them into Jenkins pipelines for continuous testing and reporting.
+- **Bookkeeping & finance tracking system (Excel)** — designed and executed 112 manual test cases covering multi-rate VAT (0–20% and mixed), partial/full payments and account reconciliation; owned data-migration validation with field-level comparison.
+- **Flutter mobile app** — 96 test cases across 12 modules; verified delete/archive flows and schema migrations (v1–v9) across 11 related SQLite tables.
+- **E-commerce site** — daily automated smoke suite on GitHub Actions; JMeter performance runs; identified redirect and routing misconfigurations via network traffic analysis.
 
-Currently, I work as a freelance QA engineer, contributing to open-source projects, developing test tools, and publishing technical content. I build API and UI automation projects on GitHub, participate in alpha/beta testing of mobile and web apps, and collaborate on initiatives like the ISTQB & TTB "CT-GenAI" certification beta review.
+## Earlier
 
-My tools include Java, Selenium, Rest Assured, Postman, Jenkins, TestNG, JUnit, Git, Jira, and more. I’m committed to ongoing learning through certifications, bootcamps, and hands-on experimentation.  
+- **QA Engineer, B2B/B2C e-commerce company (2023–2024)** — built a Selenium + RestAssured framework (Page Object Model) from scratch, integrated it into Jenkins, ran parallel cross-browser suites, validated tiered B2B pricing and third-party exchange-rate and metal-price APIs.
+- **Co-founder & QA Engineer, B2C marketplace startup (2020–2023)** — owned software quality end to end; built the Java/Selenium regression suite with risk-based priority on payment and order flows.
 
-I'm seeking new opportunities where I can apply my skills to deliver robust, automated QA solutions with a focus on reliability, usability, and continuous improvement.
+## Stack
 
----
+Java · Selenium · RestAssured · TestNG · Maven · Postman/Newman · JMeter · Jenkins · GitHub Actions · Git · Jira · TestRail · Allure · SQL (MySQL, SQLite) · Linux
 
-📍 Location: Istanbul
+## Beta testing
+
+Exploratory testing on closed-beta Android apps; reported functional defects and usability issues.
+
+## Contact
+
+kara.taygun@gmail.com · [LinkedIn](https://www.linkedin.com/in/taygunkara)
+
