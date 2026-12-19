@@ -1,30 +1,32 @@
-<h1 align="center">Taygun Kara</h1>
+# Taygun Kara
+
 <h3 align="center">Software Test Engineer | ISTQB Certified Tester</h3>
 
-QA Engineer with a Java test-automation focus. I build UI and API automation and test the business rules where defects cost real money: payments, tiered B2B pricing, VAT bands, account reconciliation.
+I'm a QA Engineer focused on Java-based test automation, covering both UI and API testing. I pay particular attention to business-critical workflows where bugs can have a direct financial impact, such as payment processing, tiered B2B pricing, VAT calculations and account reconciliation.
 
-Technical Reviewer for the ISTQB® CT-GenAI syllabus. Reviewed the Turkish translations of CT-AI v2.0 and CTAL Test Analyst with the Turkish Testing Board.
+I also contribute to ISTQB materials. I served as a Technical Reviewer for the CT-GenAI syllabus and reviewed the Turkish translations of CT-AI v2.0 and CTAL Test Analyst in collaboration with the Turkish Testing Board.
 
-## Client work (2024–present, project-based)
+## Client work (2024–present)
 
-- **Bookkeeping & finance tracking system (Excel)** — designed and executed 112 manual test cases covering multi-rate VAT (0–20% and mixed), partial/full payments and account reconciliation; owned data-migration validation with field-level comparison.
-- **Flutter mobile app** — 96 test cases across 12 modules; verified delete/archive flows and schema migrations (v1–v9) across 11 related SQLite tables.
-- **E-commerce site** — daily automated smoke suite on GitHub Actions; JMeter performance runs; identified redirect and routing misconfigurations via network traffic analysis.
+Working on different projects, mainly focused on functional testing, automation and data validation.
 
-## Earlier
+- **Bookkeeping & finance tracking system** — Designed and executed 112 manual test cases covering multiple VAT rates (0–20% and mixed rates), partial and full payments, and account reconciliation. Also handled data migration validation through field-level comparisons.
+- **Flutter mobile app** — Prepared and executed 96 test cases across 12 modules. Tested delete and archive operations, as well as database schema migrations from v1 to v9 across 11 related SQLite tables.
+- **E-commerce site** — Set up a daily automated smoke test suite with GitHub Actions. Performed JMeter performance tests and used network traffic analysis to identify redirect and routing configuration issues.
 
-- **QA Engineer, B2B/B2C e-commerce company (2023–2024)** — built a Selenium + RestAssured framework (Page Object Model) from scratch, integrated it into Jenkins, ran parallel cross-browser suites, validated tiered B2B pricing and third-party exchange-rate and metal-price APIs.
-- **Co-founder & QA Engineer, B2C marketplace startup (2020–2023)** — owned software quality end to end; built the Java/Selenium regression suite with risk-based priority on payment and order flows.
+## Previous experience
 
-## Stack
+- **QA Engineer | B2B/B2C E-commerce (2023–2024)** — Built a Selenium and RestAssured automation framework from scratch using the Page Object Model. Integrated the framework with Jenkins, configured parallel cross-browser test runs and tested tiered B2B pricing along with third-party exchange-rate and metal-price APIs.
+- **Co-founder & QA Engineer | B2C Marketplace (2020–2023)** — Took responsibility for software quality from the early stages of the business. Started with manual testing and later developed a Java/Selenium regression suite, prioritizing payment and order workflows based on risk.
+
+## Technical skills
 
 Java · Selenium · RestAssured · TestNG · Maven · Postman/Newman · JMeter · Jenkins · GitHub Actions · Git · Jira · TestRail · Allure · SQL (MySQL, SQLite) · Linux
 
 ## Beta testing
 
-Exploratory testing on closed-beta Android apps; reported functional defects and usability issues.
+Experience with exploratory testing of closed-beta Android applications, reporting functional defects and usability issues.
 
 ## Contact
 
 kara.taygun@gmail.com · [LinkedIn](https://www.linkedin.com/in/taygunkara)
-
